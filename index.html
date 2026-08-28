@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="林沅鋒的個人電子名片" />
+  <title>Yuan Fong Lin — Digital Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand magnetic" href="#home" aria-label="回到首頁">YF<span>°</span></a>
+    <nav aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#works" data-i18n="navWorks">軌跡</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-button" id="languageToggle" aria-label="Switch language">EN</button>
+      <button class="icon-button theme-toggle" id="themeToggle" aria-label="切換色彩主題"><span>☼</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-aurora aurora-one"></div><div class="hero-aurora aurora-two"></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">TAIPEI · TAIWAN / 2025</p>
+        <h1 class="hero-title"><span class="reveal-line" data-i18n="heroName1">林沅鋒</span><em class="reveal-line" data-i18n="heroName2">Yuan Fong.</em></h1>
+        <p class="hero-description reveal" data-i18n="heroDescription">以設計與程式，為日常創造一點值得駐足的魔法。</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary magnetic" href="#contact"><span data-i18n="heroCta">開始對話</span><i>↗</i></a>
+          <a class="text-link" href="#about" data-i18n="heroMore">認識更多 ↓</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="抽象動態個人視覺">
+        <div class="orbit orbit-a"><span></span></div><div class="orbit orbit-b"><span></span></div>
+        <div class="glass-card profile-card">
+          <div class="avatar"><span>YF</span></div>
+          <div><strong data-i18n="cardRole">醫學生／安靜的探索者</strong><small data-i18n="cardStatus">北醫醫學系一年級</small></div>
+          <b class="online-dot"></b>
+        </div>
+        <div class="floating-tag tag-one">✦ &nbsp; DESIGN</div>
+        <div class="floating-tag tag-two">CODE / PLAY</div>
+        <div class="sphere"></div>
+      </div>
+      <a class="scroll-prompt" href="#about"><span data-i18n="scroll">向下探索</span><b></b></a>
+    </section>
+
+    <section id="about" class="about section section-pad">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">01 / ABOUT ME</p>
+        <h2 data-i18n="aboutTitle">把好奇心<br />變成可觸及的體驗。</h2>
+      </div>
+      <div class="about-content">
+        <p class="large-copy" data-i18n="aboutCopy">我是沅鋒，臺北醫學大學醫學系一年級學生。面對陌生環境時，我習慣先安靜觀察；熟悉以後，喜歡用真誠的對話與人相處。</p>
+        <div class="fact-grid">
+          <article class="fact-card"><span>06</span><p data-i18n="fact1">年數位設計經驗</p></article>
+          <article class="fact-card"><span>32</span><p data-i18n="fact2">完成的創意專案</p></article>
+          <article class="fact-card"><span>08</span><p data-i18n="fact3">造訪過的城市</p></article>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true"><div>DESIGN <i>✦</i> CODE <i>✦</i> HUMANITY <i>✦</i> DESIGN <i>✦</i> CODE <i>✦</i> HUMANITY <i>✦</i></div></div>
+    </section>
+
+    <section id="works" class="works section section-pad">
+      <div class="section-heading"><p class="eyebrow" data-i18n="worksEyebrow">02 / SELECTED MOMENTS</p><h2 data-i18n="worksTitle">一些發光的<br />成長軌跡。</h2></div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="year">2025</div><div class="timeline-dot"></div>
+          <div class="timeline-content"><p class="label" data-i18n="work1Label">CURRENTLY BUILDING</p><h3 data-i18n="work1Title">Moonlit Studio</h3><p data-i18n="work1Text">與一群好朋友製作一個讓展覽「活起來」的互動平台，探索 AI 與感性敘事的交會。</p><div class="mini-visual visual-a"><span></span><span></span><span></span></div></div>
+        </article>
+        <article class="timeline-item">
+          <div class="year">2023</div><div class="timeline-dot"></div>
+          <div class="timeline-content"><p class="label" data-i18n="work2Label">AWARD / GOLD</p><h3 data-i18n="work2Title">Taipei Design Award</h3><p data-i18n="work2Text">以《給未來的一封信》獲得金獎；一個收集城市記憶、延遲寄送的聲音裝置。</p><div class="mini-visual visual-b"><span>2033</span></div></div>
+        </article>
+        <article class="timeline-item">
+          <div class="year">2021</div><div class="timeline-dot"></div>
+          <div class="timeline-content"><p class="label" data-i18n="work3Label">A SMALL ADVENTURE</p><h3 data-i18n="work3Title">Slow Travel Journal</h3><p data-i18n="work3Text">揹著相機與筆記本在東海岸生活 47 天，也學會用更慢的速度看見世界。</p><div class="mini-visual visual-c"><b>47</b><span data-i18n="days">DAYS</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="interests section section-pad">
+      <p class="eyebrow" data-i18n="interestsEyebrow">03 / OFF SCREEN</p>
+      <h2 data-i18n="interestsTitle">工作之外，<br />我喜歡收集這些。</h2>
+      <div class="interest-list">
+        <button class="interest magnetic"><span>01</span><b data-i18n="interest1">底片攝影</b><i>◐</i></button>
+        <button class="interest magnetic"><span>02</span><b data-i18n="interest2">深夜爵士</b><i>♫</i></button>
+        <button class="interest magnetic"><span>03</span><b data-i18n="interest3">手沖咖啡</b><i>◒</i></button>
+        <button class="interest magnetic"><span>04</span><b data-i18n="interest4">山與海</b><i>⌁</i></button>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="contact-orb orb-left"></div><div class="contact-orb orb-right"></div>
+      <p class="eyebrow" data-i18n="contactEyebrow">04 / LET'S CONNECT</p>
+      <h2 data-i18n="contactTitle">下一個有趣的<br /><em>故事，從你好開始。</em></h2>
+      <a class="email magnetic" href="mailto:lin.yuanfeng@example.com">lin.yuanfeng@example.com <i>↗</i></a>
+      <div class="contact-bottom"><p data-i18n="contactLocation">目前居住於台北，遠端合作不限時區。</p><div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">IN</a><a href="#" aria-label="Behance">BE</a></div></div>
+    </section>
+  </main>
+  <footer><span>© 2025 YUAN-FENG LIN</span><span data-i18n="footer">以好奇心與溫度前行</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
